@@ -1,16 +1,15 @@
-## Hi there 👋
+# 你好，我是 notcrydiedgod 👋
 
-<!--
-**notcrydiedgod/notcrydiedgod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 关于我
 
-Here are some ideas to get you started:
+我有丰富的软件开发经验，曾参与多个行业的软件项目：
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 教培行业软件：3 年开发经验
+- 财税软件行业：5 年开发经验
+- 档案数字化软件：3 年开发经验
+
+参与的项目多以交付为导向。我熟悉项目交付流程，也注重理解业务需求，并将需求转化为可落地的软件方案。
+
+## 目前关注
+
+正在探索如何将 AI Agent 落地到企业业务场景，服务企业实际需求，帮助企业借助 AI 提升效率、实现快速成长。
